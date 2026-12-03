@@ -4,9 +4,8 @@ const readings = [
   { name: "Pothos", moisture: 64 },
 ];
 
-// Changed > to < so only plants below 30% moisture are selected.
 function needsWater(list) {
   return list.filter((p) => p.moisture < 30);
 }
-
+//So it was mentioned that dry soil means moisture below 30 so i just fixed the code to be "<" instead of ">"
 console.log("Water these:", needsWater(readings).map((p) => p.name));
